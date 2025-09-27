@@ -11,12 +11,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Abstractions\" />
     <Folder Include="Behaviors\" />
     <Folder Include="DependencyInjections\Extensions\" />
     <Folder Include="DependencyInjections\Options\" />
-    <Folder Include="UseCases\v1\Commands\" />
-    <Folder Include="UseCases\v1\Queries\" />
+    <Folder Include="UseCases\v1\Commands\Order\" />
     <Folder Include="UseCases\v2\Commands\" />
     <Folder Include="UseCases\v2\Queries\" />
   </ItemGroup>
