@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DemoCICD.Domain\DemoCICD.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\" />
+    <Folder Include="Behaviors\" />
+    <Folder Include="DependencyInjections\Extensions\" />
+    <Folder Include="DependencyInjections\Options\" />
+    <Folder Include="UseCases\v1\Commands\" />
+    <Folder Include="UseCases\v1\Queries\" />
+    <Folder Include="UseCases\v2\Commands\" />
+    <Folder Include="UseCases\v2\Queries\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="13.0.0" />
+  </ItemGroup>
+
+</Project>
